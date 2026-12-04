@@ -30,4 +30,8 @@
 
 # Debug files
 *.dSYM/
+
+# Python
+__pycache__/
+*.pyc
 *.su
