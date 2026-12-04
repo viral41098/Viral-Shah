@@ -47,6 +47,8 @@ class ContractView:
     other_side_snc_till_10: Optional[float] = None
     delta: Optional[float] = None
     iv_percent: Optional[float] = None
+    vega: Optional[float] = None
+    gamma: Optional[float] = None
 
 
 @dataclass
