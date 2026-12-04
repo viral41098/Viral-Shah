@@ -1,0 +1,6 @@
+timestamp,price_source,underlying,expiry,atm_strike,option_type,strike,contract,spot_open,spot_high,spot_low,spot_close,option_open,option_high,option_low,option_close,option_volume,risk_free_rate,iv_percent,vega,gamma,Diff IV,SNC,Diff Vega,Vega_SNC,Diff Gamma,Gamma_SNC,Sum_SNC_till_10am,Total_Sum_SNC_till_10am_CE,Total_Sum_SNC_till_10am_PE,Sum_Vega_SNC_till_10am,Total_Sum_Vega_SNC_till_10am_CE,Total_Sum_Vega_SNC_till_10am_PE,Sum_Gamma_SNC_till_10am,Total_Sum_Gamma_SNC_till_10am_CE,Total_Sum_Gamma_SNC_till_10am_PE
+2026-11-25 09:15:00,fixture,IDEA,2026-12-29,12,CE,12,IDEA26DEC12CE,12,12.2,11.9,12.1,0.55,0.55,0.55,0.55,1000,0.10,33.5,0.014,0.3,,,,,,,,,,,,,,,
+2026-11-25 09:15:00,fixture,IDEA,2026-12-29,12,PE,12,IDEA26DEC12PE,12,12.2,11.9,12.1,0.4,0.4,0.4,0.4,1000,0.10,31.0,0.013,0.29,,,,,,,,,,,,,,,
+2026-11-25 10:00:00,fixture,IDEA,2026-12-29,12,CE,13,IDEA26DEC13CE,12,12.2,11.9,12.1,99,99,99,99,1000,0.10,40.0,0.001,0.01,,,,,,,,,,,,,,,
+2026-11-25 10:00:00,fixture,IDEA,2026-12-29,12,CE,12,IDEA26DEC12CE,12,12.2,11.9,12.1,10,10,10,10,1000,0.10,34.0,0.015,0.31,,,,,,,,8,2,,,,,,
+2026-11-25 10:00:00,fixture,IDEA,2026-12-29,12,PE,12,IDEA26DEC12PE,12,12.2,11.9,12.1,4,4,4,4,1000,0.10,29.0,0.012,0.28,,,,,,,,8,2,,,,,,
